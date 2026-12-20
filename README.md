@@ -73,7 +73,7 @@ Task3_PasswordGenerator/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://github.com/vyshu2301/CodSoft-Python-PasswordGenerator.git
 ```
 
 **2. Navigate to the project directory**
